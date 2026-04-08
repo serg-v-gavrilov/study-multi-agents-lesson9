@@ -1,0 +1,119 @@
+d:\Sergey\AI\study-multi-agents\lesson9>python mcp_servers/search_mcp.py
+C:\Users\Sergey\AppData\Local\Programs\Python\Python314\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+
+
+                                   ╭──────────────────────────────────────────────────────────────────────────────╮
+                                   │                                                                              │
+                                   │                                                                              │
+                                   │                         ▄▀▀ ▄▀█ █▀▀ ▀█▀ █▀▄▀█ █▀▀ █▀█                        │
+                                   │                         █▀  █▀█ ▄▄█  █  █ ▀ █ █▄▄ █▀▀                        │
+                                   │                                                                              │
+                                   │                                                                              │
+                                   │                                FastMCP 3.2.0                                 │
+                                   │                            https://gofastmcp.com                             │
+                                   │                                                                              │
+                                   │                  🖥  Server:      SearchMCP, 3.2.0                            │
+                                   │                  🚀 Deploy free: https://horizon.prefect.io                  │
+                                   │                                                                              │
+                                   ╰──────────────────────────────────────────────────────────────────────────────╯
+
+
+[04/08/26 20:34:55] INFO     Starting MCP server 'SearchMCP' with transport 'streamable-http' on http://127.0.0.1:8901/mcp            transport.py:299
+INFO:     Started server process [9732]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8901 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61238 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61239 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:61240 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61241 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61243 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61244 - "POST /mcp HTTP/1.1" 200 OK
+Loading weights: 100%|█████████████████████████████████████████████████████████| 201/201 [00:00<00:00, 9836.94it/s]
+XLMRobertaForSequenceClassification LOAD REPORT from: BAAI/bge-reranker-base
+Key                             | Status     |  |
+--------------------------------+------------+--+-
+roberta.embeddings.position_ids | UNEXPECTED |  |
+
+Notes:
+- UNEXPECTED    :can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+INFO:     127.0.0.1:61249 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61250 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61251 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61252 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61257 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61262 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61263 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:61264 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61265 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61268 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61269 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61270 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61271 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61272 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61273 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61285 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61286 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61287 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61288 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61289 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61290 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61298 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61299 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61300 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61301 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61302 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61303 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62159 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64073 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64074 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64075 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64076 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64078 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64079 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64080 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64081 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64082 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64088 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64089 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64090 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64091 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64096 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51899 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51900 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51901 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51902 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51904 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51905 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51906 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51907 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51908 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51909 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51910 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51911 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51930 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51931 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51932 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51933 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51934 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51935 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51936 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51937 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51946 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51947 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51948 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51949 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55272 - "DELETE /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62595 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62596 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62597 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62598 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62600 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62601 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62602 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62603 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62604 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62605 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62606 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57709 - "DELETE /mcp HTTP/1.1" 200 OK
